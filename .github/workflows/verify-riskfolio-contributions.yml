@@ -46,7 +46,7 @@ jobs:
           for branch in fix/brinson-asset-alignment candidate/brinson-unheld-sectors fix/brinson-unmatched-dates candidate/precomputed-silhouette; do
             case "$branch" in
               fix/brinson-asset-alignment) module=riskfolio/src/RiskFunctions.py; test=tests/test_brinson_asset_alignment.py; expected=4;;
-              candidate/brinson-unheld-sectors) module=riskfolio/src/RiskFunctions.py; test=tests/test_brinson_unheld_sectors.py; expected=3;;
+              candidate/brinson-unheld-sectors) module=riskfolio/src/RiskFunctions.py; test=tests/test_brinson_unheld_sectors.py; expected=5;;
               fix/brinson-unmatched-dates) module=riskfolio/src/RiskFunctions.py; test=tests/test_brinson_unmatched_dates.py; expected=2;;
               candidate/precomputed-silhouette) module=riskfolio/src/AuxFunctions.py; test=tests/test_precomputed_silhouette.py; expected=2;;
             esac
